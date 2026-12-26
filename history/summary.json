@@ -4,19 +4,18 @@
     "url": "https://www.der-reiskoch.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.der-reiskoch.de.ico",
     "slug": "blog",
-    "status": "up",
+    "status": "down",
     "uptime": "99.78%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.15%",
-    "uptimeMonth": "98.65%",
-    "uptimeYear": "98.86%",
-    "time": 1000,
+    "uptimeDay": "97.96%",
+    "uptimeWeek": "93.86%",
+    "uptimeMonth": "98.59%",
+    "uptimeYear": "98.85%",
+    "time": 999,
     "timeDay": 850,
     "timeWeek": 769,
     "timeMonth": 935,
     "timeYear": 982,
     "dailyMinutesDown": {
-      "2026-02-07": 15,
       "2026-02-13": 27,
       "2026-02-14": 18,
       "2026-02-22": 15,
@@ -66,7 +65,8 @@
       "2026-10-21": 201,
       "2026-12-20": 30,
       "2026-12-23": 429,
-      "2026-12-25": 131
+      "2026-12-25": 131,
+      "2026-12-26": 29
     }
   },
   {
@@ -74,19 +74,18 @@
     "url": "https://kommentare.koch-reis.de/",
     "icon": "https://icons.duckduckgo.com/ip3/kommentare.koch-reis.de.ico",
     "slug": "comments-service",
-    "status": "up",
+    "status": "down",
     "uptime": "99.80%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.29%",
-    "uptimeMonth": "98.69%",
-    "uptimeYear": "98.92%",
-    "time": 797,
+    "uptimeDay": "98.29%",
+    "uptimeWeek": "94.05%",
+    "uptimeMonth": "98.63%",
+    "uptimeYear": "98.93%",
+    "time": 796,
     "timeDay": 649,
     "timeWeek": 627,
     "timeMonth": 732,
     "timeYear": 781,
     "dailyMinutesDown": {
-      "2026-01-30": 40,
       "2026-01-31": 29,
       "2026-02-05": 18,
       "2026-02-13": 26,
@@ -136,7 +135,8 @@
       "2026-10-21": 196,
       "2026-12-20": 25,
       "2026-12-23": 424,
-      "2026-12-25": 126
+      "2026-12-25": 126,
+      "2026-12-26": 25
     }
   },
   {
@@ -144,11 +144,11 @@
     "url": "https://bilder.koch-reis.de/media/_pantry/_/asiatische_zutaten.jpg",
     "icon": "https://icons.duckduckgo.com/ip3/bilder.koch-reis.de.ico",
     "slug": "media-server",
-    "status": "up",
+    "status": "down",
     "uptime": "98.92%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.44%",
-    "uptimeMonth": "98.72%",
+    "uptimeDay": "98.63%",
+    "uptimeWeek": "94.24%",
+    "uptimeMonth": "98.67%",
     "uptimeYear": "96.87%",
     "time": 999,
     "timeDay": 908,
@@ -156,7 +156,6 @@
     "timeMonth": 963,
     "timeYear": 976,
     "dailyMinutesDown": {
-      "2026-01-25": 22,
       "2026-01-30": 40,
       "2026-01-31": 29,
       "2026-02-05": 17,
@@ -213,7 +212,8 @@
       "2026-10-21": 191,
       "2026-12-20": 21,
       "2026-12-23": 419,
-      "2026-12-25": 121
+      "2026-12-25": 121,
+      "2026-12-26": 20
     }
   },
   {
@@ -221,19 +221,18 @@
     "url": "https://api.koch-reis.de/resize/v2/?width=190&src=%2fmedia%2f0900%2f0918%2fnuea_pad_phed_prik_thai_on.jpg",
     "icon": "https://icons.duckduckgo.com/ip3/api.koch-reis.de.ico",
     "slug": "resize-image-service",
-    "status": "up",
+    "status": "down",
     "uptime": "99.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.58%",
-    "uptimeMonth": "98.75%",
+    "uptimeDay": "98.96%",
+    "uptimeWeek": "94.43%",
+    "uptimeMonth": "98.72%",
     "uptimeYear": "99.07%",
-    "time": 807,
+    "time": 806,
     "timeDay": 661,
     "timeWeek": 616,
     "timeMonth": 733,
     "timeYear": 779,
     "dailyMinutesDown": {
-      "2026-01-25": 22,
       "2026-01-30": 40,
       "2026-01-31": 29,
       "2026-02-05": 17,
@@ -283,7 +282,8 @@
       "2026-10-21": 186,
       "2026-12-20": 16,
       "2026-12-23": 414,
-      "2026-12-25": 116
+      "2026-12-25": 116,
+      "2026-12-26": 15
     }
   },
   {
@@ -291,12 +291,12 @@
     "url": "https://api.koch-reis.de/social-media/v1/?src=reiskoch&format=pin&id=1390&title=Gurkensalat%20nach%20Sichuan%20Art",
     "icon": "https://icons.duckduckgo.com/ip3/api.koch-reis.de.ico",
     "slug": "pin-generation-service",
-    "status": "up",
-    "uptime": "96.39%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.83%",
-    "uptimeMonth": "98.81%",
-    "uptimeYear": "89.99%",
+    "status": "down",
+    "uptime": "96.40%",
+    "uptimeDay": "99.29%",
+    "uptimeWeek": "94.73%",
+    "uptimeMonth": "98.79%",
+    "uptimeYear": "89.98%",
     "time": 835,
     "timeDay": 907,
     "timeWeek": 819,
@@ -377,7 +377,8 @@
       "2026-08-10": 29,
       "2026-10-21": 182,
       "2026-12-23": 409,
-      "2026-12-25": 112
+      "2026-12-25": 112,
+      "2026-12-26": 10
     }
   },
   {
@@ -385,11 +386,11 @@
     "url": "https://api.koch-reis.de/flyer/v1/?id=/2026/20260315_celle.jpg",
     "icon": "https://icons.duckduckgo.com/ip3/api.koch-reis.de.ico",
     "slug": "calendar-flyer-service",
-    "status": "up",
+    "status": "down",
     "uptime": "95.74%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.93%",
-    "uptimeMonth": "98.83%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "94.88%",
+    "uptimeMonth": "98.82%",
     "uptimeYear": "90.04%",
     "time": 297,
     "timeDay": 373,
@@ -472,7 +473,8 @@
       "2026-08-10": 24,
       "2026-10-21": 177,
       "2026-12-23": 404,
-      "2026-12-25": 107
+      "2026-12-25": 107,
+      "2026-12-26": 5
     }
   },
   {
@@ -480,11 +482,11 @@
     "url": "https://api.koch-reis.de/youtube/v1/?file=m_HzLtoRP64.webp",
     "icon": "https://icons.duckduckgo.com/ip3/api.koch-reis.de.ico",
     "slug": "you-tube-preview-service",
-    "status": "up",
+    "status": "down",
     "uptime": "99.70%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.03%",
-    "uptimeMonth": "98.86%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "95.02%",
+    "uptimeMonth": "98.85%",
     "uptimeYear": "99.31%",
     "time": 451,
     "timeDay": 578,
@@ -535,7 +537,8 @@
       "2026-08-10": 20,
       "2026-10-21": 172,
       "2026-12-23": 400,
-      "2026-12-25": 102
+      "2026-12-25": 102,
+      "2026-12-26": 1
     }
   }
 ]
