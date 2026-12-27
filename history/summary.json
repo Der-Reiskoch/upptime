@@ -4,19 +4,18 @@
     "url": "https://www.der-reiskoch.de",
     "icon": "https://icons.duckduckgo.com/ip3/www.der-reiskoch.de.ico",
     "slug": "blog",
-    "status": "up",
+    "status": "down",
     "uptime": "99.78%",
-    "uptimeDay": "84.62%",
-    "uptimeWeek": "92.25%",
-    "uptimeMonth": "98.15%",
+    "uptimeDay": "97.96%",
+    "uptimeWeek": "91.96%",
+    "uptimeMonth": "98.08%",
     "uptimeYear": "98.82%",
-    "time": 1000,
-    "timeDay": 1045,
+    "time": 999,
+    "timeDay": 1354,
     "timeWeek": 826,
-    "timeMonth": 941,
-    "timeYear": 980,
+    "timeMonth": 942,
+    "timeYear": 981,
     "dailyMinutesDown": {
-      "2026-02-13": 27,
       "2026-02-14": 18,
       "2026-02-22": 15,
       "2026-02-23": 46,
@@ -66,7 +65,8 @@
       "2026-12-20": 30,
       "2026-12-23": 429,
       "2026-12-25": 131,
-      "2026-12-26": 221
+      "2026-12-26": 221,
+      "2026-12-27": 29
     }
   },
   {
@@ -74,19 +74,18 @@
     "url": "https://kommentare.koch-reis.de/",
     "icon": "https://icons.duckduckgo.com/ip3/kommentare.koch-reis.de.ico",
     "slug": "comments-service",
-    "status": "up",
+    "status": "down",
     "uptime": "99.79%",
-    "uptimeDay": "84.96%",
-    "uptimeWeek": "92.40%",
-    "uptimeMonth": "98.19%",
+    "uptimeDay": "98.29%",
+    "uptimeWeek": "92.15%",
+    "uptimeMonth": "98.14%",
     "uptimeYear": "98.89%",
-    "time": 796,
-    "timeDay": 712,
+    "time": 795,
+    "timeDay": 848,
     "timeWeek": 639,
-    "timeMonth": 731,
+    "timeMonth": 737,
     "timeYear": 770,
     "dailyMinutesDown": {
-      "2026-01-31": 29,
       "2026-02-05": 18,
       "2026-02-13": 26,
       "2026-02-14": 17,
@@ -136,7 +135,8 @@
       "2026-12-20": 25,
       "2026-12-23": 424,
       "2026-12-25": 126,
-      "2026-12-26": 217
+      "2026-12-26": 217,
+      "2026-12-27": 25
     }
   },
   {
@@ -144,19 +144,18 @@
     "url": "https://bilder.koch-reis.de/media/_pantry/_/asiatische_zutaten.jpg",
     "icon": "https://icons.duckduckgo.com/ip3/bilder.koch-reis.de.ico",
     "slug": "media-server",
-    "status": "up",
+    "status": "down",
     "uptime": "98.91%",
-    "uptimeDay": "85.29%",
-    "uptimeWeek": "92.54%",
-    "uptimeMonth": "98.24%",
-    "uptimeYear": "96.83%",
+    "uptimeDay": "98.63%",
+    "uptimeWeek": "92.34%",
+    "uptimeMonth": "98.19%",
+    "uptimeYear": "96.84%",
     "time": 1000,
-    "timeDay": 942,
+    "timeDay": 1106,
     "timeWeek": 826,
-    "timeMonth": 962,
+    "timeMonth": 971,
     "timeYear": 975,
     "dailyMinutesDown": {
-      "2026-01-30": 40,
       "2026-01-31": 29,
       "2026-02-05": 17,
       "2026-02-13": 26,
@@ -213,7 +212,8 @@
       "2026-12-20": 21,
       "2026-12-23": 419,
       "2026-12-25": 121,
-      "2026-12-26": 212
+      "2026-12-26": 212,
+      "2026-12-27": 20
     }
   },
   {
@@ -221,19 +221,18 @@
     "url": "https://api.koch-reis.de/resize/v2/?width=190&src=%2fmedia%2f0900%2f0918%2fnuea_pad_phed_prik_thai_on.jpg",
     "icon": "https://icons.duckduckgo.com/ip3/api.koch-reis.de.ico",
     "slug": "resize-image-service",
-    "status": "up",
+    "status": "down",
     "uptime": "99.67%",
-    "uptimeDay": "85.63%",
-    "uptimeWeek": "92.69%",
-    "uptimeMonth": "98.28%",
-    "uptimeYear": "99.03%",
+    "uptimeDay": "98.96%",
+    "uptimeWeek": "92.54%",
+    "uptimeMonth": "98.25%",
+    "uptimeYear": "99.04%",
     "time": 805,
-    "timeDay": 535,
+    "timeDay": 631,
     "timeWeek": 586,
-    "timeMonth": 721,
+    "timeMonth": 725,
     "timeYear": 776,
     "dailyMinutesDown": {
-      "2026-01-30": 40,
       "2026-01-31": 29,
       "2026-02-05": 17,
       "2026-02-13": 25,
@@ -283,7 +282,8 @@
       "2026-12-20": 16,
       "2026-12-23": 414,
       "2026-12-25": 116,
-      "2026-12-26": 207
+      "2026-12-26": 207,
+      "2026-12-27": 15
     }
   },
   {
@@ -291,17 +291,17 @@
     "url": "https://api.koch-reis.de/social-media/v1/?src=reiskoch&format=pin&id=1390&title=Gurkensalat%20nach%20Sichuan%20Art",
     "icon": "https://icons.duckduckgo.com/ip3/api.koch-reis.de.ico",
     "slug": "pin-generation-service",
-    "status": "up",
-    "uptime": "96.38%",
-    "uptimeDay": "85.96%",
-    "uptimeWeek": "92.83%",
-    "uptimeMonth": "98.35%",
-    "uptimeYear": "89.95%",
+    "status": "down",
+    "uptime": "96.39%",
+    "uptimeDay": "99.29%",
+    "uptimeWeek": "92.73%",
+    "uptimeMonth": "98.33%",
+    "uptimeYear": "89.94%",
     "time": 836,
-    "timeDay": 923,
+    "timeDay": 949,
     "timeWeek": 847,
-    "timeMonth": 969,
-    "timeYear": 877,
+    "timeMonth": 974,
+    "timeYear": 878,
     "dailyMinutesDown": {
       "2026-02-02": 1385,
       "2026-02-01": 1440,
@@ -378,7 +378,8 @@
       "2026-10-21": 182,
       "2026-12-23": 409,
       "2026-12-25": 112,
-      "2026-12-26": 202
+      "2026-12-26": 202,
+      "2026-12-27": 10
     }
   },
   {
@@ -386,16 +387,16 @@
     "url": "https://api.koch-reis.de/flyer/v1/?id=/2026/20260315_celle.jpg",
     "icon": "https://icons.duckduckgo.com/ip3/api.koch-reis.de.ico",
     "slug": "calendar-flyer-service",
-    "status": "up",
-    "uptime": "95.72%",
-    "uptimeDay": "86.30%",
-    "uptimeWeek": "92.97%",
-    "uptimeMonth": "98.38%",
+    "status": "down",
+    "uptime": "95.73%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "92.92%",
+    "uptimeMonth": "98.37%",
     "uptimeYear": "90.00%",
     "time": 298,
-    "timeDay": 450,
+    "timeDay": 378,
     "timeWeek": 355,
-    "timeMonth": 396,
+    "timeMonth": 399,
     "timeYear": 308,
     "dailyMinutesDown": {
       "2026-02-02": 1385,
@@ -474,7 +475,8 @@
       "2026-10-21": 177,
       "2026-12-23": 404,
       "2026-12-25": 107,
-      "2026-12-26": 197
+      "2026-12-26": 197,
+      "2026-12-27": 5
     }
   },
   {
@@ -482,16 +484,16 @@
     "url": "https://api.koch-reis.de/youtube/v1/?file=m_HzLtoRP64.webp",
     "icon": "https://icons.duckduckgo.com/ip3/api.koch-reis.de.ico",
     "slug": "you-tube-preview-service",
-    "status": "up",
+    "status": "down",
     "uptime": "99.68%",
-    "uptimeDay": "86.64%",
-    "uptimeWeek": "93.12%",
-    "uptimeMonth": "98.42%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "93.11%",
+    "uptimeMonth": "98.41%",
     "uptimeYear": "99.27%",
-    "time": 452,
-    "timeDay": 587,
+    "time": 453,
+    "timeDay": 626,
     "timeWeek": 527,
-    "timeMonth": 600,
+    "timeMonth": 602,
     "timeYear": 502,
     "dailyMinutesDown": {
       "2026-01-02": 19,
@@ -538,7 +540,8 @@
       "2026-10-21": 172,
       "2026-12-23": 400,
       "2026-12-25": 102,
-      "2026-12-26": 192
+      "2026-12-26": 192,
+      "2026-12-27": 1
     }
   }
 ]
